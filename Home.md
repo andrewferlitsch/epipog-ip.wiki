@@ -1,4 +1,2 @@
 # Sprint 1 - Oct. 3 - 28
-
-
-[PPT](sprints/Sprint 1 - Oct 3-28.pptx)
+[Sprint Review](https://github.com/andrewferlitsch/epipog/blob/master/sprints/Sprint%201%20-%20Oct%203-28.pptx)
